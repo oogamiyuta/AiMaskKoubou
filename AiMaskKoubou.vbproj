@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>AiMaskKoubou</RootNamespace>
+    <AssemblyName>AiMaskKoubou</AssemblyName>
+    <StartupObject>AiMaskKoubou.Program</StartupObject>
+    <MyType>Empty</MyType>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <Nullable>disable</Nullable>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>AIに貼る前マスク工房(無料版)</Product>
+    <Description>AIチャット等に貼る前にテキスト内の個人情報・秘密情報を検出して伏せるツール「AIに貼る前マスク工房」無料版</Description>
+  </PropertyGroup>
+</Project>
