@@ -1,5 +1,10 @@
 # AIに貼る前マスク工房(無料版)
 
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
+[![BOOTH](https://img.shields.io/badge/BOOTH-%E6%9C%89%E6%96%99%E7%89%88%20980%E5%86%86-fc4d50.svg)](https://yuta-vtuber.booth.pm/items/9425196)
+
+カスタム検出ルール・置換スタイル選択・ファイル一括処理・検出レポート出力の有料版 (980円) は [BOOTH](https://yuta-vtuber.booth.pm/items/9425196) で販売中です。
+
 AIチャットや掲示板・問い合わせフォーム等にテキストを貼る前に、メールアドレス、
 電話番号、APIキー/トークンらしき文字列、ファイルパス、IPアドレス、
 クレジットカード番号らしき数字列等を検出して伏せてからコピーできるWindowsツールです。
